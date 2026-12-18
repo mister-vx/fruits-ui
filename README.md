@@ -47,7 +47,3 @@ project/
 ## Author
 
 Created as a front-end development practice project.
-
----
-
-**Made with ❤️ using HTML & CSS.**
